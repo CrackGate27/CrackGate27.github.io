@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>GATE 2027 - IIT Madras</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f4f4f4;
+        }
+
+        /* Header and Navigation */
+        header {
+            background-color: #800000; /* IIT Madras maroon */
+            color: #FFD700; /* Gold */
+            padding: 1rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header img {
+            height: 60px;
+            width: 60px;
+            object-fit: contain;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #FFD700;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #fff;
+        }
+
+        /* Mobile navigation toggle */
+        .nav-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: #FFD700;
+            font-size: 1.5rem;
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        #hero {
+            background: linear-gradient(to right, #800000, #FFD700);
+            color: white;
+            text-align: center;
+            padding: 4rem 2rem;
+        }
+
+        #hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        #hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+        }
+
+        /* Sections */
+        section {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            color: #800000;
+            margin-bottom: 1rem;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #800000;
+            color: #FFD700;
+            text-align: center;
+            padding: 1rem;
+        }
+
+        footer a {
+            color: #FFD700;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #fff;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            nav ul {
+                display: none;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                width: 100%;
+                background-color: #800000;
+                padding: 1rem;
+            }
+
+            nav ul.show {
+                display: flex;
+            }
+
+            .nav-toggle {
+                display: block;
+            }
+
+            #hero h1 {
+                font-size: 2rem;
+            }
+
+            #hero p {
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="/IIT_Madras_Logo.svg.png"
+            alt="IIT Madras Logo"
+            loading="lazy"
+        />
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#about">About</a></li>
+                <li><a href="#syllabus">Syllabus</a></li>
+                <li><a href="#notes">Notes</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button id="nav-toggle" class="nav-toggle">☰</button>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <h1>GATE 2027 Exam</h1>
+            <p>Organized by IIT Madras | Dates: Notified Soon | Stay updated for more information!</p>
+        </section>
+
+        <section id="about">
+            <h2>About GATE</h2>
+            <p>
+                GATE (Graduate Aptitude Test in Engineering) is a national-level exam for
+                M.Tech admissions and PSU jobs. IIT Madras is the organizing institute for 2027.
+            </p>
+        </section>
+
+        <section id="syllabus">
+            <h2>Syllabus</h2>
+            <p>The GATE 2027 syllabus covers various engineering disciplines. Key topics include:</p>
+            <ul>
+                <li><strong>General Aptitude:</strong> Verbal Ability, Numerical Ability.</li>
+                <li><strong>Engineering Mathematics:</strong> Linear Algebra, Calculus, Differential Equations.</li>
+                <li>
+                    <strong>Core Subjects:</strong> Varies by paper (e.g., Computer Science,
+                    Mechanical, Electrical). Refer to the official GATE website for detailed
+                    syllabus per branch.
+                </li>
+            </ul>
+            <p>
+                Download the full syllabus:
+                <a href="/GATE_CS_2026_Syllabus.pdf" target="_blank" rel="noopener noreferrer"
+                    >Official Syllabus PDF</a
+                >
+            </p>
+        </section>
+
+        <section id="notes">
+            <h2>Notes</h2>
+            <p>Access study notes and resources for GATE preparation:</p>
+            <ul>
+                <li><strong>Topic-wise Notes:</strong> Handwritten notes for key subjects like Data Structures, Thermodynamics, and Circuits.</li>
+                <li><strong>Important Formulas:</strong> Quick reference sheets for quick revision.</li>
+                <li><strong>Previous Year Questions:</strong> Solved papers with explanations.</li>
+            </ul>
+            <p>
+                Download notes:
+                <a href="https://github.com/CrackGate27/GATE_Handwritten_Notes" target="_blank" rel="noopener noreferrer">Study Notes Archive</a>
+            </p>
+        </section>
+
+        <section id="resources">
+            <h2>Resources</h2>
+            <p>More exam preparation resources, mock tests, and reference links will be updated soon.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact & Support</h2>
+            <p>For queries and support, please contact the IIT Madras examination cell through official channels.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2027 IIT Madras. All rights reserved.</p>
+        <a href="https://www.iitm.ac.in" target="_blank" rel="noopener noreferrer">Visit IIT Madras </a>
+        (This is not actual site)
+    </footer>
+
+    <script>
+        // Mobile navigation toggle
+        document.getElementById("nav-toggle").addEventListener("click", function () {
+            const navMenu = document.getElementById("nav-menu");
+            navMenu.classList.toggle("show");
+        });
+    </script>
+</body>
+</html>
